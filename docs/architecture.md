@@ -35,7 +35,7 @@ priority = top severity score + volume score + tactic diversity score
 
 The final score is capped at `100`.
 
-This intentionally simple model is explainable in an interview and easy to tune for a team.
+This intentionally simple model is easy to explain and easy to tune for a team.
 
 ## Analyst Workflow
 

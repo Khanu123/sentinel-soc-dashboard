@@ -28,11 +28,11 @@ The tool follows a simple pipeline:
 5. Map tactics to MITRE ATT&CK context.
 6. Export reports for analysts.
 
-I intentionally kept the first version explainable. In an interview, I can walk through every line of the scoring model and explain the tradeoffs.
+I intentionally kept the first version explainable: every line of the scoring model can be walked through and its tradeoffs explained.
 
 ## What I Added For Professional Polish
 
-To make the project more employer-ready, I added:
+To make the project easier to review, I added:
 
 - unit tests
 - GitHub Actions
@@ -42,7 +42,6 @@ To make the project more employer-ready, I added:
 - MITRE ATT&CK context
 - architecture documentation
 - a case study
-- interview notes
 
 Those extras matter because real security work is not just code. It is documentation, communication, and repeatable process.
 

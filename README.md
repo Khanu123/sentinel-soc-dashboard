@@ -1,20 +1,17 @@
 # Sentinel SOC Dashboard
 
-![Focus](https://img.shields.io/badge/Focus-SOC%20Triage-green)
 [![tests](https://github.com/Khanu123/sentinel-soc-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/Khanu123/sentinel-soc-dashboard/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active_portfolio_project-brightgreen)
 
 ![Report preview](docs/screenshots/report-preview.png)
 
-## Employer Review
+## At a glance
 
 | Area | Evidence |
 | --- | --- |
-| Target role | SOC Analyst / Security Operations |
 | Strongest proof | MITRE mapping, severity scoring, false-positive notes, exportable incident report |
 | Start here | [docs/examples/example_soc_report.md](docs/examples/example_soc_report.md) |
-| Deeper review | [docs/employer-review.md](docs/employer-review.md) |
 | Roadmap | [docs/roadmap.md](docs/roadmap.md) |
 
 Sentinel SOC Dashboard is a defensive security project that turns raw alert data into prioritized analyst cases. It is designed to show practical SOC thinking: grouping related alerts, mapping MITRE ATT&CK context, scoring severity, recording analyst notes, handling possible false positives, and exporting reports that a junior analyst could use during triage.
@@ -23,7 +20,7 @@ Sentinel SOC Dashboard is a defensive security project that turns raw alert data
 
 SOC teams do not need another noisy alert list. They need clear prioritization, evidence, next actions, and a way to explain why a case should be escalated or monitored. This project demonstrates that workflow in a safe synthetic lab.
 
-This is the project I would lead with in interviews because it shows:
+It covers:
 
 - Practical blue-team mindset.
 - Python automation beyond basic scripts.
@@ -140,7 +137,6 @@ No real customer data, credentials, exploit code, or live scanning is included.
 - [Architecture](docs/architecture.md)
 - [Case Study](docs/case-study.md)
 - [How I Built a SOC Alert Triage Tool](docs/how-i-built-soc-alert-triage-tool.md)
-- [Interview Notes](INTERVIEW_NOTES.md)
 - [Roadmap](ROADMAP.md)
 
 ## Skills Demonstrated
@@ -157,5 +153,5 @@ No real customer data, credentials, exploit code, or live scanning is included.
 
 ## Responsible Use
 
-This project is defensive. It analyzes provided alert data and does not perform scanning, exploitation, credential attacks, or intrusive actions. All sample data is synthetic and intended for learning, portfolio review, and interview discussion.
+This project is defensive. It analyzes provided alert data and does not perform scanning, exploitation, credential attacks, or intrusive actions. All sample data is synthetic and intended for learning and demonstration.
 
