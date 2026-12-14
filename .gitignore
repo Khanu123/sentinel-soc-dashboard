@@ -5,3 +5,6 @@ soc_report.html
 soc_report.md
 soc_cases.csv
 soc_cases.json
+*.pyc
+*.egg-info/
+.pytest_cache/

@@ -2,19 +2,11 @@
 
 [![tests](https://github.com/Khanu123/sentinel-soc-dashboard/actions/workflows/tests.yml/badge.svg)](https://github.com/Khanu123/sentinel-soc-dashboard/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Status](https://img.shields.io/badge/status-active_portfolio_project-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ![Report preview](docs/screenshots/report-preview.png)
 
-## At a glance
-
-| Area | Evidence |
-| --- | --- |
-| Strongest proof | MITRE mapping, severity scoring, false-positive notes, exportable incident report |
-| Start here | [docs/examples/example_soc_report.md](docs/examples/example_soc_report.md) |
-| Roadmap | [docs/roadmap.md](docs/roadmap.md) |
-
-Sentinel SOC Dashboard is a defensive security project that turns raw alert data into prioritized analyst cases. It is designed to show practical SOC thinking: grouping related alerts, mapping MITRE ATT&CK context, scoring severity, recording analyst notes, handling possible false positives, and exporting reports that a junior analyst could use during triage.
+Sentinel SOC Dashboard is a defensive security project that turns raw alert data into prioritized analyst cases. It groups related alerts, maps MITRE ATT&CK context, scores severity, records analyst notes, handles likely false positives and exports reports an analyst can use during triage.
 
 ## Why This Project Matters
 
